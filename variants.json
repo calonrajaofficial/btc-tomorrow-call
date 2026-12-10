@@ -1,0 +1,32 @@
+{
+  "B1": {
+    "lever": "CPI + level di atas $50k (bid bertahan)",
+    "title": "Friday $50,400 — cooler CPI",
+    "text": "Bitcoin closes Friday at $50,400 as the cooler November CPI print keeps risk bid above $50,000."
+  },
+  "B2": {
+    "lever": "Fed hike (widely expected) sebagai katalis tunggal",
+    "title": "Friday $50,900 — Fed hike buy",
+    "text": "Bitcoin closes Friday at $50,900 as traders buy the Fed's widely expected December hike."
+  },
+  "B3": {
+    "lever": "Hold/consolidasi — $49.600 di antara support $49.000 dan cap $51.078",
+    "title": "Friday $49,600 — CPI steadies bids",
+    "text": "Bitcoin closes Friday at $49,600, holding the $49,000 level as the cooler CPI print steadies bids below $51,078."
+  },
+  "B4": {
+    "lever": "Down — profit-taking setelah +4,8% ke $50.894",
+    "title": "Friday $48,900 — profit-taking",
+    "text": "Bitcoin closes Friday at $48,900 as profit-taking follows the jump to $50,894."
+  },
+  "B5": {
+    "lever": "Options expiry 11 Des — pin di round number $50.000",
+    "title": "Friday $50,000 — options expiry pin",
+    "text": "Bitcoin closes Friday at $50,000, pinned to the round number into the December 11 options expiry."
+  },
+  "B6": {
+    "lever": "CPI squeeze menembus high $51.078 (level beda dari lapangan $51.400)",
+    "title": "Friday $51,600 — CPI squeeze",
+    "text": "Bitcoin closes Friday at $51,600 as a cooler-than-expected CPI print squeezes shorts through the $51,078 high."
+  }
+}
