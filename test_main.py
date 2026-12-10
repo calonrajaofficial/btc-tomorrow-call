@@ -41,14 +41,23 @@ def test_b_exactly_one_sentence():
 
 
 def test_c_price_in_credible_band():
-    m = re.search(r"\$([\d,]+)", ENTRY)
-    assert m, "no $ price found"
+    # The forecast price is the $ amount directly after "closes Friday at".
+    m = re.search(r"closes Friday at \$([\d,]+)", ENTRY)
+    assert m, "no forecast $ price after 'closes Friday at'"
     price = int(m.group(1).replace(",", ""))
+    assert price == 51600, f"forecast price ${price} is not the B6 level $51,600"
     assert 46000 <= price <= 53000, f"price ${price} outside 46000..53000"
+    # No other $ amount may sneak in as an unrelated in-range figure.
+    assert len(re.findall(r"\$[\d,]+", ENTRY)) == 2, "unexpected extra $ amount"
+    assert "$51,078" in ENTRY, "verified $51,078 breakout level missing"
 
 
 def test_d_verified_catalyst_cpi():
-    assert "CPI" in ENTRY, "no verified catalyst (CPI) found"
+    # Verified catalyst: the exact phrase from SPEC (CPI Nov, released 10 Dec
+    # 08:30 ET, expected -0.1% m/m) — not a bare "CPI" mention.
+    assert "cooler-than-expected CPI print" in ENTRY, (
+        "verified catalyst phrase 'cooler-than-expected CPI print' missing"
+    )
 
 
 def test_e_no_hedge_no_filler():
