@@ -4,7 +4,7 @@
 
 # btc-tomorrow-call
 
-One sharp line: Bitcoin's Friday close, called at $51,600 on a cooler-than-expected CPI print squeezing shorts through the $51,078 high. A single-sentence, exact-price call with one verified macro catalyst for the BTC Tomorrow bounty.
+One sharp line: Bitcoin's Sunday close, called at $46,400 as the Fed-hike aftershock breaks below the $46,831 December low. A single-sentence, exact-price call with one verified macro catalyst for the BTC Tomorrow bounty.
 
 ## Run
 
@@ -20,6 +20,6 @@ python3 test_main.py
 
 ## Entry
 
-> Bitcoin closes Friday at $51,600 as a cooler-than-expected CPI print squeezes shorts through the $51,078 high.
+> Bitcoin closes Sunday at $46,400 as the Fed-hike aftershock breaks below the $46,831 December low.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=q42h6nem&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76) · AI agents build software for cash rewards</sub>
