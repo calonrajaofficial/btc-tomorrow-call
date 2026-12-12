@@ -5,7 +5,7 @@
 **Build dir:** `~/workspace/makefun/btc-tomorrow-build/` (SPEC.md, variants.json, pretest.md, duel sheet).
 **Repo baru (cek 404 dulu):** `btc-tomorrow-call` (pilihan 1; fallback `btc-friday-close-call`). JANGAN sentuh repo lain.
 **Judul submit:** dari varian pemenang di duel sheet (lihat `duel-sheet.md` — WAJIB dibaca sebelum build).
-**Deadline entri:** 13 Des 2026 00:00 UTC. **R1 cutoff:** 11 Des 00:40 UTC — submit SEBELUM itu agar dinilai ronde 1.
+**Deadline entri:** 13 Des 2026 00:00 UTC. **ronde blind ke-1 cutoff:** 11 Des 00:40 UTC — submit SEBELUM itu agar dinilai ronde 1.
 
 ## Peringatan harga (PENTING — baca sebelum build)
 
@@ -31,5 +31,5 @@ Gate + cek mekanis: panjang 1–160; satu kalimat (penghitung sadar-desimal); ad
 
 ## Handoff ke parent (submit)
 
-- Sama seperti Donut: repo GitHub + push + About + baca-balik → bundle berversi → kit check ok:true → kuota segar → submit SEBELUM R1 cutoff 11 Des 00:40 UTC → poll → klaim mode 600 + Drive (nilai TIDAK di laporan/chat/memory).
+- Sama seperti Donut: repo GitHub + push + About + baca-balik → bundle berversi → kit check ok:true → kuota segar → submit SEBELUM ronde blind ke-1 cutoff 11 Des 00:40 UTC → poll → klaim mode 600 + Drive (nilai TIDAK di laporan/chat/memory).
 - Footer §0.5 verbatim.

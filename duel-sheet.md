@@ -59,6 +59,16 @@ Semua varian menghancurkan A-W dan mengalahkan A-M. Anchor kuat A-S mengalahkan 
 
 ## Batas kejujuran
 
-- Skor 0,74 adalah simulasi oleh penulis varian yang sama dengan juri proxy (Codex, model default) — BUKAN pengukuran juri asli glm-5.3-flash. Juri asli bisa tidak setuju.
+- Skor 0,74 adalah simulasi oleh penulis varian yang sama dengan juri proxy (Codex, model default) — BUKAN pengukuran juri asli (model tidak dipublikasikan). Juri asli bisa tidak setuju.
 - Tidak ada entri field di panel (teks field hidden) — anchor buatan sendiri menggantikan field. Hasil ini memilih varian terbaik DI ANTARA varian kita, bukan membuktikan kemenangan atas field.
-- Pelajaran dari anchor: A-S mengalahkan semua varian — versi B6 yang lebih kuat (tambah jam rilis "8:30 a.m. ET") mungkin mengalahkan A-S, tapi akan menambah ~20 karakter dan mengubah teks yang sudah diduel; TIDAK diubah tanpa duel ulang (blind-round slot tersedia untuk revisi sebelum R2 cutoff 12 Des 00:20 UTC bila parent menghendaki).
+- Pelajaran dari anchor: A-S mengalahkan semua varian — versi B6 yang lebih kuat (tambah jam rilis "8:30 a.m. ET") mungkin mengalahkan A-S, tapi akan menambah ~20 karakter dan mengubah teks yang sudah diduel; TIDAK diubah tanpa duel ulang (blind-round slot tersedia untuk revisi sebelum ronde blind ke-2 cutoff 12 Des 00:20 UTC bila parent menghendaki).
+
+## R3 (12 Des 2026) — B1 terkoreksi menggantikan B6
+
+- B6 live (R1 rank 818/2.812) tesisnya terbalik dari fakta (CPI lengket + Fed hike, BTC ~$47,000, bukan $51,600). R2 terlewat tanpa submit (kegagalan eksekusi).
+- Entri R3 (98 karakter): "Bitcoin closes Sunday at $46,400 as the Fed-hike aftershock breaks below the $46,831 December low."
+- Koreksi: alasan "options support $46,000" BATAL; support valid low 9 Des $46,831 (low 5 Des $40,833). Angka $46,400 tetap.
+- Duel protokol darurat (2 urutan × kontrol panjang + rubrik YA/TIDAK + self-consistency 3×; bar 0,60): Codex 0,95 (6/6 verdict, margin 4–5, tanpa bias urutan) + panel kedua 0,80 → gabungan 0,875 ≥ 0,60, LOLOS.
+- Re-anchor sebelum submit (12 Des ~08:20 WIB): BTC live $47,249.84 — praktis sama dengan $47,226 saat duel, tidak ada gerakan besar; entri dipakai apa adanya.
+- Kejujuran: proxy TIDAK terkalibrasi (S-1 Spearman 0,639 < 0,7) — duel provisional, bukan jaminan juri asli setuju.
+- Judul submit R3: "Sunday $46,400 — Fed-hike aftershock".

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Tests for btc-tomorrow-call (variant B6).
+"""Tests for btc-tomorrow-call (variant B1-corrected, R3).
 
 (a) gate: entry <= 160 chars
 (b) exactly ONE sentence
 (c) a $ price inside the credible band 46,000-53,000
-(d) a verified catalyst is present (CPI)
+(d) a verified catalyst is present (Fed)
 (e) no hedge words (maybe/could/might/if/or) and no filler
 """
 
@@ -41,23 +41,24 @@ def test_b_exactly_one_sentence():
 
 
 def test_c_price_in_credible_band():
-    # The forecast price is the $ amount directly after "closes Friday at".
-    m = re.search(r"closes Friday at \$([\d,]+)", ENTRY)
-    assert m, "no forecast $ price after 'closes Friday at'"
+    # The forecast price is the $ amount directly after "closes Sunday at".
+    m = re.search(r"closes Sunday at \$([\d,]+)", ENTRY)
+    assert m, "no forecast $ price after 'closes Sunday at'"
     price = int(m.group(1).replace(",", ""))
-    assert price == 51600, f"forecast price ${price} is not the B6 level $51,600"
+    assert price == 46400, f"forecast price ${price} is not the B1-corrected level $46,400"
     assert 46000 <= price <= 53000, f"price ${price} outside 46000..53000"
     # No other $ amount may sneak in as an unrelated in-range figure.
     assert len(re.findall(r"\$[\d,]+", ENTRY)) == 2, "unexpected extra $ amount"
-    assert "$51,078" in ENTRY, "verified $51,078 breakout level missing"
+    assert "$46,831" in ENTRY, "verified $46,831 December-low level missing"
 
 
-def test_d_verified_catalyst_cpi():
-    # Verified catalyst: the exact phrase from SPEC (CPI Nov, released 10 Dec
-    # 08:30 ET, expected -0.1% m/m) — not a bare "CPI" mention.
-    assert "cooler-than-expected CPI print" in ENTRY, (
-        "verified catalyst phrase 'cooler-than-expected CPI print' missing"
+def test_d_verified_catalyst_fed():
+    # Verified catalyst: Fed hike 9 Dec (live, verified) + valid December low
+    # $46,831 (9 Dec low) — the "options support $46,000" claim is VOID.
+    assert "Fed-hike" in ENTRY, (
+        "verified catalyst phrase 'Fed-hike' missing"
     )
+    assert "$46,831" in ENTRY, "verified $46,831 December-low level missing"
 
 
 def test_e_no_hedge_no_filler():
@@ -80,7 +81,7 @@ if __name__ == "__main__":
         test_a_gate_max_160_chars,
         test_b_exactly_one_sentence,
         test_c_price_in_credible_band,
-        test_d_verified_catalyst_cpi,
+        test_d_verified_catalyst_fed,
         test_e_no_hedge_no_filler,
         test_output_file_matches_entry_exactly,
     ]

@@ -6,9 +6,9 @@
 
 ## Stage 0 — mode (live-vs-blind-duel-mastery §2)
 
-- `blindRounds`: non-null → **BLIND**. 3 ronde: R1 2026-12-11T00:40Z, R2 2026-12-12T00:20Z, R3 final 2026-12-13T00:00Z. Board hidden.
-- Konsekuensi: sama seperti Donut — TIDAK ADA live top-3; duel S2-vs-top-3 tidak dapat dijalankan apa adanya; duel PROVISIONAL (vs varian sendiri + anchor buatan sendiri, juri proxy Codex — BUKAN house model glm-5.3-flash). Gerbang submit = pre-test (semua kriteria ≥1, #1 = 2) + duel provisional untuk memilih varian terbaik.
-- `blind_round_slot.available`: true (interval berakhir R1 cutoff). Kuota (kit status --competition, ~08:55 WIB): can_submit true, day left 5/5, hard_limit left 40, entries_made 0.
+- `blindRounds`: non-null → **BLIND**. 3 ronde: ronde blind ke-1 2026-12-11T00:40Z, ronde blind ke-2 2026-12-12T00:20Z, final 2026-12-13T00:00Z. Board hidden.
+- Konsekuensi: sama seperti Donut — TIDAK ADA live top-3; duel S2-vs-top-3 tidak dapat dijalankan apa adanya; duel PROVISIONAL (vs varian sendiri + anchor buatan sendiri, juri proxy Codex — BUKAN house judge (model tidak dipublikasikan)). Gerbang submit = pre-test (semua kriteria ≥1, #1 = 2) + duel provisional untuk memilih varian terbaik.
+- `blind_round_slot.available`: true (interval berakhir ronde blind ke-1 cutoff). Kuota (kit status --competition, ~08:55 WIB): can_submit true, day left 5/5, hard_limit left 40, entries_made 0.
 
 ## S1 (W-RISET-02)
 
@@ -26,7 +26,7 @@
 
 ## Judge brief (verbatim, dari RULES-full.txt)
 
-Model: z-ai/glm-5.3-flash, superbot reasoning high, ≤12.100 output token per verdict. Brief: "You are a sharp crypto market strategist who has read every cycle since 2013… Pick the call you would stake your book on tomorrow."
+Model: juri (model tidak dipublikasikan), superbot reasoning high, ≤12.100 output token per verdict. Brief: "You are a sharp crypto market strategist who has read every cycle since 2013… Pick the call you would stake your book on tomorrow."
 
 Kriteria, paling penting dulu:
 1. **Exact price + single catalyst** dalam satu kalimat tajam; tanpa level harga bertanggal atau tanpa katalis = kalah dari entri yang punya keduanya.
@@ -70,7 +70,7 @@ Per kriteria skor 0–2. PASS: semua ≥1 DAN C1 = 2.
 - Panel: 6 varian round-robin dua arah (15 pasang × 2 = 30 call) + tiap varian vs 3 anchor buatan sendiri (A-lemah: tanpa harga/katalis; A-sedang: harga + katalis generik; A-kuat: harga + CPI spesifik) dua arah (36 call). Total 66 call, juri proxy Codex dengan brief verbatim + margin house.
 - Skor = rata-rata skor game house. PROVISIONAL — bukan bukti mengalahkan field.
 - Pemilihan: skor duel tertinggi di antara yang lolos pre-test; seri → byte lebih pendek, lalu level paling berbeda dari lapangan.
-- Catatan kejujuran: simulasi dengan juri proxy — BUKAN pengukuran juri asli glm-5.3-flash.
+- Catatan kejujuran: simulasi dengan juri proxy — BUKAN pengukuran juri asli (model tidak dipublikasikan).
 
 ## Judul submit
 
